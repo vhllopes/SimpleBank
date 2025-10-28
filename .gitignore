@@ -1,0 +1,7 @@
+
+# C# system files
+.vs/
+bin/
+obj/
+*.user
+
